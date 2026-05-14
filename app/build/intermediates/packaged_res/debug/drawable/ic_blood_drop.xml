@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Blood drop shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 C54,20 30,52 30,68 C30,81.25 40.75,92 54,92 C67.25,92 78,81.25 78,68 C78,52 54,20 54,20 Z" />
+    <!-- Cross / plus sign inside -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M50,58 L58,58 L58,50 L50,50 Z M50,78 L58,78 L58,70 L50,70 Z M40,64 L40,72 L48,72 L48,64 Z M60,64 L60,72 L68,72 L68,64 Z M48,64 L60,64 L60,72 L48,72 Z" />
+</vector>

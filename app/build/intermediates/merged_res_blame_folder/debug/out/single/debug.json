@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_history.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_splash.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/anim_slide_in_left.xml.flat",
+        "source": "com.raktavahini.app-main-41:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_bg_blood_badge.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/bg_blood_badge.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_bg_header_curved.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/bg_header_curved.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_bg_gradient_red.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/bg_gradient_red.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_ripple_card.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/ripple_card.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/anim_slide_in_right.xml.flat",
+        "source": "com.raktavahini.app-main-41:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_dashboard.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_bg_circle_light_red.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/bg_circle_light_red.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_search.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_search.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_ic_blood_drop.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/ic_blood_drop.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_register.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_login.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_dropdown_item.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/dropdown_item.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_profile.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_activity_results.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/anim_slide_out_right.xml.flat",
+        "source": "com.raktavahini.app-main-41:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/anim_slide_out_left.xml.flat",
+        "source": "com.raktavahini.app-main-41:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/layout_item_donor_card.xml.flat",
+        "source": "com.raktavahini.app-main-41:/layout/item_donor_card.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-merged_res-39:/drawable_ic_back_arrow.xml.flat",
+        "source": "com.raktavahini.app-main-41:/drawable/ic_back_arrow.xml"
+    }
+]

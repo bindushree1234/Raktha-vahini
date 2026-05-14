@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <string-array name="blood_groups">
+        <item>A+</item>
+        <item>A-</item>
+        <item>B+</item>
+        <item>B-</item>
+        <item>AB+</item>
+        <item>AB-</item>
+        <item>O+</item>
+        <item>O-</item>
+    </string-array>
+    <color name="amber_warning">#FFC107</color>
+    <color name="black">#000000</color>
+    <color name="card_bg">@color/white</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="colorError">@color/pink_accent</color>
+    <color name="colorOnPrimary">@color/white</color>
+    <color name="colorOnSecondary">@color/red_900</color>
+    <color name="colorOnSurface">@color/black</color>
+    <color name="colorPrimary">@color/red_800</color>
+    <color name="colorPrimaryDark">@color/red_900</color>
+    <color name="colorSecondary">@color/red_100</color>
+    <color name="colorSurface">@color/white</color>
+    <color name="colorSurfaceVariant">@color/red_50</color>
+    <color name="gradient_end">#CC000000</color>
+    <color name="gradient_start">#00000000</color>
+    <color name="green_success">#4CAF50</color>
+    <color name="grey_100">#F5F5F5</color>
+    <color name="grey_200">#EEEEEE</color>
+    <color name="grey_400">#BDBDBD</color>
+    <color name="grey_50">#FAFAFA</color>
+    <color name="grey_600">#757575</color>
+    <color name="grey_800">#424242</color>
+    <color name="grey_900">#212121</color>
+    <color name="off_white">#F5F5F5</color>
+    <color name="pink_accent">#FF1744</color>
+    <color name="red_100">#FFCDD2</color>
+    <color name="red_400">#EF5350</color>
+    <color name="red_50">#FFEBEE</color>
+    <color name="red_500">#F44336</color>
+    <color name="red_600">#E53935</color>
+    <color name="red_700">#D32F2F</color>
+    <color name="red_800">#C62828</color>
+    <color name="red_900">#B71C1C</color>
+    <color name="shimmer_base">#FFEBEE</color>
+    <color name="shimmer_highlight">#FFFFFF</color>
+    <color name="statusBarColor">@color/red_900</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_radius">12dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="icon_lg">64dp</dimen>
+    <dimen name="icon_md">40dp</dimen>
+    <dimen name="icon_sm">24dp</dimen>
+    <dimen name="icon_xl">96dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="splash_icon_size">120dp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_headline">24sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <string name="app_name">Rakta-Vahini</string>
+    <string name="app_tagline">Every Drop Counts</string>
+    <string name="available_donors">Available</string>
+    <string name="btn_call">Call Donor</string>
+    <string name="btn_record_donation">Record New Donation</string>
+    <string name="btn_register">Register as Donor</string>
+    <string name="btn_search">Search Donors</string>
+    <string name="cancel">Cancel</string>
+    <string name="dashboard_emergency">Emergency Search</string>
+    <string name="dashboard_history">History</string>
+    <string name="dashboard_profile">My Profile</string>
+    <string name="dashboard_search">Find Donors</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="dashboard_welcome">Welcome, %1$s</string>
+    <string name="distance_km">%1$.1f km away</string>
+    <string name="donation_recorded">Donation recorded!</string>
+    <string name="eligible">Eligible</string>
+    <string name="error_fields">Please fill all required fields</string>
+    <string name="error_location">Unable to get location</string>
+    <string name="error_network">Network error. Please try again.</string>
+    <string name="error_server">Server error. Please try later.</string>
+    <string name="hint_location">City / Area</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="history_title">Donation History</string>
+    <string name="label_availability">Available for Donation</string>
+    <string name="label_blood_group">Select Blood Group</string>
+    <string name="last_donated">Last Donated: %1$s</string>
+    <string name="loading">Loading…</string>
+    <string name="never_donated">Never Donated</string>
+    <string name="no_donors_found">No eligible donors found</string>
+    <string name="no_donors_subtitle">Try expanding your search radius or a different blood group</string>
+    <string name="no_history">No donation history yet</string>
+    <string name="ok">OK</string>
+    <string name="profile_title">My Profile</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="radius_10">10 km</string>
+    <string name="radius_20">20 km</string>
+    <string name="radius_50">50 km</string>
+    <string name="register_success">Registration successful!</string>
+    <string name="register_title">Join as a Donor</string>
+    <string name="results_found">%1$d donors found</string>
+    <string name="results_title">Available Donors</string>
+    <string name="retry">Retry</string>
+    <string name="search_blood_group">Required Blood Group</string>
+    <string name="search_radius">Search Radius</string>
+    <string name="search_title">Emergency Search</string>
+    <string name="splash_subtitle">Healthcare Blood Donor Finder</string>
+    <string name="total_donors">Total Donors</string>
+    <style name="RaktaVahini.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="RaktaVahini.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="strokeColor">@color/red_800</item>
+    </style>
+    <style name="RaktaVahini.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/card_stroke</item>
+    </style>
+    <style name="RaktaVahini.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/red_800</item>
+        <item name="hintTextColor">@color/red_800</item>
+        <item name="android:textColorHint">@color/grey_600</item>
+    </style>
+    <style name="Theme.RaktaVahini" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/red_800</item>
+        <item name="colorPrimaryVariant">@color/red_900</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/red_400</item>
+        <item name="colorSecondaryVariant">@color/red_100</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/grey_600</item>
+        <item name="android:textColorHint">@color/grey_600</item>
+        <item name="android:editTextColor">@color/black</item>
+
+        <item name="android:statusBarColor">@color/red_900</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar" ns1:ignore="NewApi">true</item>
+        <item name="colorError">@color/pink_accent</item>
+    </style>
+    <style name="Theme.RaktaVahini.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/red_800</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_blood_drop</item>
+        <item name="postSplashScreenTheme">@style/Theme.RaktaVahini</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>

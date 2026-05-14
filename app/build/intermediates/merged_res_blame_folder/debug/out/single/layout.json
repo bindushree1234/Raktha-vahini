@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_results.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_login.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_register.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/dropdown_item.xml",
+        "source": "com.raktavahini.app-main-41:/layout/dropdown_item.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_dashboard.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_profile.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_search.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_search.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/item_donor_card.xml",
+        "source": "com.raktavahini.app-main-41:/layout/item_donor_card.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_history.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.raktavahini.app-mergeDebugResources-38:/layout/activity_splash.xml",
+        "source": "com.raktavahini.app-main-41:/layout/activity_splash.xml"
+    }
+]
